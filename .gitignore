@@ -1,0 +1,20 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+staticfiles/
+
+# IDE and system files
+.idea/
+.vscode/
+.DS_Store
+
+# Local database
+*.sqlite3
+
+# Development notes
+AGENTS.md
+PROGRESS.md
+
+# Original assignment
+materials/brief.md
