@@ -1,0 +1,15 @@
+services:
+  portal:
+    build: .
+    container_name: buyer_portal_web
+    env_file: .env
+    command: gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 1 --threads 2
+    expose:
+      - "8000"
+    networks:
+      - shared_proxy
+    restart: unless-stopped
+
+networks:
+  shared_proxy:
+    external: true

@@ -1,20 +1,18 @@
 .venv/
-.env
 __pycache__/
 *.pyc
 staticfiles/
-
-# IDE and system files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite3
+*.log
+.DS_Store
 .idea/
 .vscode/
-.DS_Store
-
-# Local database
-*.sqlite3
-
-# Development notes
 AGENTS.md
 PROGRESS.md
-
-# Original assignment
-materials/brief.md
